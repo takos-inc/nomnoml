@@ -1,0 +1,6 @@
+node_modules/
+dist-static/
+.terraform/
+test/output.svg
+*.log
+.DS_Store

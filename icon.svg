@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#073642"/>
+      <stop offset="100%" stop-color="#002b36"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#bg)"/>
+  <rect x="12" y="12" width="232" height="232" rx="48" fill="none" stroke="#2aa198" stroke-width="4" opacity="0.5"/>
+  <!-- Top UML class box -->
+  <rect x="52" y="38" width="152" height="58" rx="10" fill="#fdf6e3" stroke="#b58900" stroke-width="5"/>
+  <line x1="52" y1="64" x2="204" y2="64" stroke="#b58900" stroke-width="3"/>
+  <rect x="76" y="47" width="104" height="10" rx="5" fill="#073642"/>
+  <rect x="70" y="75" width="72" height="8" rx="4" fill="#586e75"/>
+  <!-- Connector arrow lines -->
+  <path d="M128 96 v28 M128 124 h-50 v22 M128 124 h50 v22" fill="none" stroke="#93a1a1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="78,150 70,136 86,136" fill="#2aa198"/>
+  <polygon points="178,150 170,136 186,136" fill="#2aa198"/>
+  <!-- Bottom left UML box -->
+  <rect x="34" y="152" width="88" height="62" rx="10" fill="#eee8d5" stroke="#268bd2" stroke-width="5"/>
+  <line x1="34" y1="178" x2="122" y2="178" stroke="#268bd2" stroke-width="3"/>
+  <rect x="48" y="161" width="60" height="9" rx="4.5" fill="#073642"/>
+  <rect x="48" y="191" width="46" height="8" rx="4" fill="#657b83"/>
+  <!-- Bottom right UML box -->
+  <rect x="134" y="152" width="88" height="62" rx="10" fill="#eee8d5" stroke="#2aa198" stroke-width="5"/>
+  <line x1="134" y1="178" x2="222" y2="178" stroke="#2aa198" stroke-width="3"/>
+  <rect x="148" y="161" width="60" height="9" rx="4.5" fill="#073642"/>
+  <rect x="148" y="191" width="48" height="8" rx="4" fill="#657b83"/>
+</svg>

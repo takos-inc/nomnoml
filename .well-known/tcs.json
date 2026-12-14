@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "nomnoml",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "developer",
+  "tags": [
+    "developer",
+    "diagrams",
+    "uml",
+    "architecture",
+    "editor"
+  ],
+  "suggestedName": "nomnoml",
+  "name": {
+    "ja": "nomnoml",
+    "en": "nomnoml"
+  },
+  "description": {
+    "ja": "シンプルなテキスト記法から UML クラス図やアーキテクチャ図を高速に描画できるブラウザ完結型ダイアグラムエディタです。SVG・PNG 出力や複数ファイル管理にも対応します。",
+    "en": "A fast browser-based UML and architecture diagram editor that renders sassy diagrams from concise plain-text syntax with instant live preview and SVG/PNG export."
+  },
+  "badge": {
+    "ja": "すぐ使える",
+    "en": "Ready"
+  },
+  "iconUrl": "icon.svg"
+}
